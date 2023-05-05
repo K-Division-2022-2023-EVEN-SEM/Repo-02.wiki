@@ -20,13 +20,13 @@ A vegetable cutter for household usage. There is a need for such a machine to re
 | 12. | Do you want the blades to be replaceable?   | Yes.  | Function |
 | 13. |  How long should the battery last after being fully charged?  | 2 hours.  | Constraint |
 |  14.| Do you want to be alerted after the vegetable is cut and if yes then how? |  Yes. With a beep sound. | Function|
-|  15.|   What extra features would you prefer? |  The machine should be able to work with battery power as well as plug-in connection. | Function |
+|  15.|   What extra features would you prefer? |  The machine should be able to work with battery power as well as plug-in connection. The chopped vegetables should be hygienic and must not | Function |
 
 
 ## **Basic Survey and requirements :**
 | Sl.No. |   Observations from the Survey |   Requirements|  
 |--------|--------------------------------|---------------|
-|  |   |   |   
-|  |   |   |   
-|  |   |   |   
-|  |   |   |   
+| 1. |Cost   | The machine must be affordable and must cover the budget of the user.   |   
+|  2.|  Weight |   The machine must be lightweight and portable.|   
+|  3.|   Number of vegetables to be chopped|   |   
+|  4.|   |   |   
